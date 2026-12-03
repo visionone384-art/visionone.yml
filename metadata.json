@@ -1,0 +1,6 @@
+{
+  "name": "One Vision",
+  "description": "Kelompok percetakan dan studio desain grafis One Vision — layanan desain merek, cetak mug custom, ID card PVC/RFID, brosur promosi, dan katalog produk profesional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
