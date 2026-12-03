@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { resolveAssetUrl } from '../utils/assetPath';
 
 interface NavbarProps {
   orderCount: number;
@@ -28,7 +29,7 @@ export function Navbar({ orderCount, onOpenOrderDrawer }: NavbarProps) {
         >
           <span className="bg-white rounded-md p-0.5 flex items-center justify-center shrink-0">
             <img
-              src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_14.47.08_6085f781.jpeg"
+              src={resolveAssetUrl('/assets/aistudio/WhatsApp_Image_2026-12-02_at_14.47.08_6085f781.jpeg')}
               alt="Logo One Vision"
               className="h-9 w-9 object-contain"
             />

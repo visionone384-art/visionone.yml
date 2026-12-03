@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Layers } from 'lucide-react';
+import { resolveAssetUrl } from '../utils/assetPath';
 
 interface StudioImageProps {
   src: string;
@@ -35,7 +36,7 @@ export function StudioImage({
   return (
     <div className={`${aspectClassName} w-full overflow-hidden bg-[#14161D] ${className}`}>
       <img
-        src={src}
+        src={resolveAssetUrl(src)}
         alt={alt}
         referrerPolicy="no-referrer"
         loading="lazy"

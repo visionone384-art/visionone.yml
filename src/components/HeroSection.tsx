@@ -1,5 +1,6 @@
 import { ArrowDownRight } from 'lucide-react';
 import { STUDIO_CAPABILITIES } from '../data/printCatalog';
+import { resolveAssetUrl } from '../utils/assetPath';
 
 interface HeroSectionProps {
   onJumpToCalculator: () => void;
@@ -75,7 +76,7 @@ export function HeroSection({ onJumpToCalculator }: HeroSectionProps) {
             <div className="h-full rounded-xl overflow-hidden border border-zinc-800 bg-[#14161D] flex flex-col">
               <div className="w-full bg-white px-6 py-6 sm:py-7 flex items-center justify-center border-b border-zinc-800">
                 <img
-                  src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_14.47.08_6085f781.jpeg"
+                  src={resolveAssetUrl('/assets/aistudio/WhatsApp_Image_2026-12-02_at_14.47.08_6085f781.jpeg')}
                   alt="Logo Resmi One Vision — Monogram OV dengan tulisan ONE VISION"
                   className="max-h-44 sm:max-h-48 w-auto object-contain"
                 />

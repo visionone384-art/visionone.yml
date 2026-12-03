@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Expand, ImagePlus, Trash2, X } from 'lucide-react';
 import posterTelatela5k from '../assets/images/poster_telatela_5k_1796267645391.jpg';
+import { resolveAssetUrl } from '../utils/assetPath';
 
 type ImageFitMode = 'cover-top' | 'contain-warm' | 'contain-white' | 'cover';
 
@@ -181,7 +182,7 @@ export function GallerySection() {
                   aria-label={`Lihat ukuran penuh: ${item.title}`}
                 >
                   <img
-                    src={item.imageUrl}
+                    src={resolveAssetUrl(item.imageUrl)}
                     alt={`${item.title} — Galeri One Vision`}
                     loading="lazy"
                     className={`${getImageClass(
@@ -261,7 +262,7 @@ export function GallerySection() {
             </div>
             <div className="bg-[#09090B] flex items-center justify-center p-4 max-h-[75vh]">
               <img
-                src={previewItem.imageUrl}
+                src={resolveAssetUrl(previewItem.imageUrl)}
                 alt={previewItem.title}
                 className="max-h-[70vh] w-auto object-contain rounded-lg"
               />

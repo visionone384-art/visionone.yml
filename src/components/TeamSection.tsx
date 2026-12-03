@@ -1,3 +1,5 @@
+import { resolveAssetUrl } from '../utils/assetPath';
+
 interface TeamMember {
   index: string;
   name: string;
@@ -68,7 +70,7 @@ export function TeamSection() {
               {member.photoPath ? (
                 <div className="aspect-[4/5] w-full bg-zinc-100 overflow-hidden pt-2">
                   <img
-                    src={member.photoPath}
+                    src={resolveAssetUrl(member.photoPath)}
                     alt={`${member.name} — Anggota Kelompok One Vision`}
                     loading="lazy"
                     className="w-full h-full object-cover object-top"
